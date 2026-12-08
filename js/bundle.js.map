@@ -1,0 +1,1 @@
+{"version":3,"file":"js/bundle.js","mappings":"yBAEAA,QAAQC,IAAI,Y","sources":["webpack://webpack-static-template/./src/js/index.js"],"sourcesContent":["import '../scss/style.scss'\n\nconsole.log('It works!')\n"],"names":["console","log"],"sourceRoot":""}
