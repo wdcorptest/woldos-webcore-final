@@ -1,14 +1,76 @@
-// Every block file loads the variables it uses: @use is file-scoped
-@use '../variables' as vars;
+@use '../mixins' as *;
+@use '../variables' as *;
 
-body {
-  padding: 1rem;
+* {
   margin: 0;
-  font-family: Comic, sans-serif;
-  background-color: vars.$background;
-  color: vars.$text;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+body {
+  font-family: $primary-font;
+  background-color: #f8f8f8;
+  letter-spacing: -0.2px;
+  color: $primary-text;
+}
+.cps-footer {
+  @include flex-between;
+  gap: 16px;
+  text-align: center;
+  flex-direction: column;
+  margin: 16px;
+
+  &__text {
+    font-size: 14px;
+    line-height: 16px;
+    letter-spacing: 0;
+    color: $secondary-text;
+  }
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    text-align: start;
+    height: 81px;
+  }
 }
 
-h3 {
-  color: vars.$accent;
+// Utilities
+.button {
+  display: flex;
+  font-family: $medium;
+  gap: 14px;
+  font-size: 16px;
+  line-height: 24px;
+  margin-left: 16px;
+  cursor: pointer;
+}
+.header {
+  @include flex-start;
+  padding: $padding;
+  background-color: $background;
+  line-height: 24px;
+  font-size: 16px;
+  height: 80px;
+  font-weight: 400;
+  box-shadow: $inset;
+}
+@media (max-width: 767px) {
+  .swiper::after {
+    position: absolute;
+    content: '';
+    right: 0;
+    top: 16px;
+    width: 24px;
+    height: 81px;
+    background: linear-gradient(to right, transparent, #f8f8f8);
+    pointer-events: none;
+    z-index: 5;
+  }
+}
+@media (max-width: 1119px) {
+  .hide {
+    display: none;
+  }
+}
+@media (min-width: 1120px) {
 }

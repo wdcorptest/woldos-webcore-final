@@ -1,0 +1,138 @@
+@use '../mixins' as *;
+@use '../variables' as *;
+
+.sidebar {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+
+  &.sidebar--open {
+    display: block;
+  }
+  
+  &__modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background-color: rgba($color: #ffffff, $alpha: 0.8);
+    backdrop-filter: blur(4px);
+  }
+  &__content-block {
+    position: relative;
+    background-color: $background;
+    overflow-y: auto;
+    scrollbar-width: none;
+    max-width: 320px;
+    width: 320px;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 20px 0 40px #0e185033;
+  }
+
+  label {
+    color: $primary-text;
+  }
+  a {
+    font-family: TTLakes-Medium;
+    font-weight: 500;
+    text-decoration: none;
+    color: $primary-text;
+  }
+  address {
+    font-style: normal;
+  }
+  ul {
+    list-style: none;
+  }
+
+  &__address-mail {
+    color: $primary-text;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  &__address-telephone {
+    font-size: 24px;
+    font-weight: 700;
+  }
+  &__header,
+  &__footer {
+    flex-shrink: 0;
+  }
+
+  &__upper-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 19px 24px;
+  }
+  &__upper-menu-left {
+    display: flex;
+    gap: 16px;
+  }
+  &__navigation {
+    position: relative;
+    padding-top: 24px;
+  }
+  &__navigation-link,
+  &__navigation-link--active {
+    padding-block: 5px;
+    padding-left: 24px;
+    display: flex;
+    align-items: center;
+  }
+  &__navigation-link--active::before {
+    position: absolute;
+    content: '';
+    width: 4px;
+    height: 32px;
+    left: 0;
+    background-color: #41f6d7;
+    border-radius: 0 20px 20px 0;
+    color: $secondary-text;
+  }
+  &__navigation-link--active {
+    color: $secondary-text;
+  }
+  &__navigation-link:hover {
+    color: $secondary-text;
+  }
+  &__navigation-list {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(8px, 2vh, 22px);
+    margin-bottom: 30px;
+  }
+
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+    padding-left: 24px;
+    padding-bottom: 32px;
+  }
+  &__button-box {
+    display: flex;
+    gap: 16px;
+    padding-bottom: 16px;
+  }
+  &__address {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 40px;
+  }
+  &__language-box {
+    display: flex;
+    gap: 7px;
+    font-size: 16px;
+    line-height: 24px;
+    color: $primary-text;
+    font-family: TTLakes-Medium;
+  }
+  &__language-box label:has(input:checked) {
+    color: $secondary-text;
+  }
+}

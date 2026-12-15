@@ -1,3 +1,9 @@
 // Entry point for styles: fonts first, then one @use per block
 @use 'fonts';
 @use 'blocks/page';
+@use 'blocks/buttons';
+@use 'blocks/brands-block';
+@use 'blocks/main-content';
+@use 'blocks/repairs-block';
+@use 'blocks/prices-block';
+@use 'blocks/sidebar';

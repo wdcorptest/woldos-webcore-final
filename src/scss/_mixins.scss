@@ -1,0 +1,28 @@
+@use 'variables' as vars;
+
+@mixin reset-spacing {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+@mixin flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+@mixin flex-start {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@mixin divider {
+  content: '';
+  width: 2px;
+  height: 32px;
+  background-color: #eaeaea;
+}

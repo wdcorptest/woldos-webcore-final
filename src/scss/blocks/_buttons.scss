@@ -1,0 +1,37 @@
+@use '../mixins' as *;
+@use '../variables' as *;
+
+button {
+  @include reset-spacing;
+  background: transparent;
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  transition:
+    transform 0.1s,
+    filter 0.1s ease-in;
+  &:hover {
+    transform: translateY(-2px);
+    filter: opacity(0.5);
+  }
+}
+a {
+  transition:
+    transform 0.1s,
+    filter 0.1s ease-in;
+  &:hover {
+    transform: translateX(2px);
+    filter: opacity(0.5);
+  }
+}
+input[type='radio'] {
+  appearance: none;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+.is-open .arrow {
+  transform: rotate(180deg);
+}

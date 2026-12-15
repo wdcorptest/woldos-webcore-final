@@ -1,0 +1,226 @@
+@use '../mixins' as *;
+@use '../variables' as *;
+
+.main-block {
+  background-color: #f8f8f8;
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+.upper-menu {
+  @include flex-between;
+  padding: $padding;
+  background-color: $background;
+  max-height: 88px;
+  box-shadow: $shadow;
+  position: relative;
+
+  &__left-group,
+  &__right-group {
+    display: flex;
+    gap: $gap;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: $gap;
+
+    &::after {
+      content: '';
+      width: 2px;
+      height: 32px;
+      background-color: #eaeaea;
+    }
+  }
+}
+
+.nav-menu {
+  &__title {
+    position: relative;
+    display: flex;
+    font-family: $bold;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: -0.6px;
+    color: $primary-text;
+    padding-left: 20px;
+
+    &::before {
+      position: absolute;
+      content: '';
+      width: 4px;
+      height: 40px;
+      left: 0;
+      background-color: #41f6d7;
+      border-radius: 0 30px 30px 0;
+      color: #7e7e82;
+    }
+  }
+  &__list {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    list-style: none;
+    scrollbar-width: none;
+    margin: 0 16px;
+    margin-bottom: 24px;
+    white-space: nowrap;
+  }
+  &__item {
+    @include flex-center;
+    margin-top: 24px;
+    padding: 8px 16px;
+    height: 40px;
+    border: 2px solid transparent;
+
+    &:hover,
+    &:focus-within,
+    &:active {
+      border: 2px solid #b8ffec;
+      background-color: $background;
+      border-radius: 6px;
+      outline: none;
+    }
+  }
+  &__link {
+    text-decoration: none;
+    color: $secondary-text;
+    line-height: 24px;
+    font-size: 16px;
+  }
+}
+.content-box {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1120px;
+
+  &__picture {
+    max-width: 100%;
+    height: auto;
+  }
+  &__block {
+    padding: 0 16px;
+    padding-bottom: $padding;
+  }
+  &__content {
+    padding-bottom: $padding;
+  }
+  &__paragraph-second {
+    padding-top: $padding;
+  }
+}
+
+@media (min-width: 767px) and (max-width: 1119px) {
+  .upper-menu {
+    &__profile {
+      display: flex;
+      align-items: center;
+      gap: $gap;
+
+      &::after {
+        content: '';
+        width: 2px;
+        height: 32px;
+        background-color: #eaeaea;
+      }
+    }
+    &__chat,
+    &__contact {
+      display: flex;
+      align-items: center;
+    }
+    &__logo::after {
+      display: none;
+    }
+    &__burger {
+      display: flex;
+      align-items: center;
+      gap: $gap;
+
+      &::after {
+        content: '';
+        width: 2px;
+        height: 32px;
+        background-color: #eaeaea;
+      }
+    }
+  }
+
+  .content-box {
+    flex-wrap: nowrap;
+    padding: 0 24px;
+
+    &__content {
+      padding-right: 48px;
+    }
+    &__block {
+      padding: 0;
+      width: 50%;
+    }
+    &__picture {
+      width: 50%;
+    }
+  }
+
+  .content-box__paragraph-second.hide {
+    display: block;
+    line-height: 20px;
+    max-height: 55px;
+    overflow: hidden;
+  }
+}
+@media (min-width: 1120px) {
+  .upper-menu {
+    display: none;
+  }
+  .nav-menu {
+    max-width: 1120px;
+    
+    &__heading {
+      @include flex-between;
+      margin-right: 30px;
+    }
+
+    &__list {
+      overflow: auto;
+      flex-wrap: wrap;
+      margin: 8px 34px 24px 34px;
+      white-space: nowrap;
+    }
+    &__item {
+      margin: 0;
+      padding: 0 16px;
+    }
+    &__submit-request.hide,
+    &__repair-status.hide {
+      @include flex-center;
+      gap: 8px;
+    }
+    &__button {
+      display: flex;
+      gap: 32px;
+      
+      &-text {
+        font-family: $medium;
+      }
+    }
+  }
+
+  .content-box {
+    flex-wrap: nowrap;
+    padding: 0 34px;
+
+    &__content {
+      padding-right: 48px;
+    }
+    &__block {
+      padding: 0;
+      width: 50%;
+    }
+    &__picture {
+      width: 50%;
+    }
+  }
+}

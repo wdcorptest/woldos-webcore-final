@@ -1,3 +1,6 @@
+import './swiper'
+import './brands-block'
+import './main-content'
+import './repairs-block'
+import './sidebar'
 import '../scss/style.scss'
-
-console.log('It works!')
