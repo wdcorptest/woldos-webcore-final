@@ -9,126 +9,130 @@
     <aside class="sidebar">
       <div class="sidebar__modal-backdrop"></div>
       <div class="sidebar__content-block">
-        <div class="sidebar__header">
-          <div class="sidebar__upper-menu">
-            <div class="sidebar__upper-menu-left">
-              <button type="button" class="sidebar__button-close">
+        <div class="sidebar__block">
+          <div class="sidebar__header">
+            <div class="sidebar__upper-menu">
+              <div class="sidebar__upper-menu-left">
+                <button type="button" class="sidebar__button-close">
+                  <img
+                    src="./img/back.webp"
+                    alt="Закрыть меню"
+                    class="sidebar__button-close-icon"
+                  />
+                </button>
+                <a class="sidebar__logo" href="./index.html">
+                  <img
+                    src="./img/logo.webp"
+                    alt="Логотип"
+                    class="sidebar__logo-icon"
+                  />
+                </a>
+              </div>
+              <div class="sidebar__upper-menu-right">
+                <button type="button" class="sidebar__button-search">
+                  <img
+                    src="./img/search.webp"
+                    alt="Поиск"
+                    class="sidebar__button-search-icon"
+                  />
+                </button>
+              </div>
+            </div>
+
+            <nav class="sidebar__navigation">
+              <ul class="sidebar__navigation-list">
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link--active"
+                    >Ремонт техники</a
+                  >
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link"
+                    >Услуги и сервисы</a
+                  >
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link"
+                    >Корпоративным клиентам</a
+                  >
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link"
+                    >Продавцам техники</a
+                  >
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link">Партнерам</a>
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link"
+                    >Производителям</a
+                  >
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link"
+                    >Наши сервисные центры</a
+                  >
+                </li>
+                <li class="sidebar__navigation-item">
+                  <a href="#" class="sidebar__navigation-link">Контакты</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="sidebar__footer">
+            <div class="sidebar__button-box">
+              <button type="button" class="sidebar__button-call">
                 <img
-                  src="./img/back.webp"
-                  alt="Закрыть меню"
-                  class="sidebar__button-close-icon"
+                  src="./img/call.webp"
+                  alt="Позвонить"
+                  class="sidebar__button-call-icon"
                 />
               </button>
-              <a class="sidebar__logo" href="./index.html">
+
+              <button type="button" class="sidebar__button-chat">
                 <img
-                  src="./img/logo.webp"
-                  alt="Логотип"
-                  class="sidebar__logo-icon"
+                  src="./img/chat.webp"
+                  alt="Написать"
+                  class="sidebar__button-chat-icon"
                 />
+              </button>
+
+              <button type="button" class="sidebar__button-profile">
+                <img
+                  src="./img/profile.webp"
+                  alt="Профиль"
+                  class="sidebar__button-profile-icon"
+                />
+              </button>
+            </div>
+
+            <address class="sidebar__address">
+              <a href="mailto:mail@cps.com" class="sidebar__address-mail">
+                mail@cps.com
               </a>
+              <a href="tel:88008908900" class="sidebar__address-telephone">
+                8 800 890 8900
+              </a>
+            </address>
+
+            <div class="sidebar__language-box">
+              <label for="ru" class="sidebar__language-ru">
+                <input type="radio" name="language" id="ru" checked />
+                RU
+              </label>
+
+              <label for="en" class="sidebar__language-en">
+                <input type="radio" name="language" id="en" />
+                EN
+              </label>
+
+              <label for="ch" class="sidebar__language-ch">
+                <input type="radio" name="language" id="ch" />
+                CH
+              </label>
             </div>
-            <div class="sidebar__upper-menu-right">
-              <button type="button" class="sidebar__button-search">
-                <img
-                  src="./img/search.webp"
-                  alt="Поиск"
-                  class="sidebar__button-search-icon"
-                />
-              </button>
-            </div>
-          </div>
-
-          <nav class="sidebar__navigation">
-            <ul class="sidebar__navigation-list">
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link--active"
-                  >Ремонт техники</a
-                >
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link"
-                  >Услуги и сервисы</a
-                >
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link"
-                  >Корпоративным клиентам</a
-                >
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link"
-                  >Продавцам техники</a
-                >
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link">Партнерам</a>
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link">Производителям</a>
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link"
-                  >Наши сервисные центры</a
-                >
-              </li>
-              <li class="sidebar__navigation-item">
-                <a href="#" class="sidebar__navigation-link">Контакты</a>
-              </li>
-            </ul>
-          </nav>
-        </div>
-
-        <div class="sidebar__footer">
-          <div class="sidebar__button-box">
-            <button type="button" class="sidebar__button-call">
-              <img
-                src="./img/call.webp"
-                alt="Позвонить"
-                class="sidebar__button-call-icon"
-              />
-            </button>
-
-            <button type="button" class="sidebar__button-chat">
-              <img
-                src="./img/chat.webp"
-                alt="Написать"
-                class="sidebar__button-chat-icon"
-              />
-            </button>
-
-            <button type="button" class="sidebar__button-profile">
-              <img
-                src="./img/profile.webp"
-                alt="Профиль"
-                class="sidebar__button-profile-icon"
-              />
-            </button>
-          </div>
-
-          <address class="sidebar__address">
-            <a href="mailto:mail@cps.com" class="sidebar__address-mail">
-              mail@cps.com
-            </a>
-            <a href="tel:88008908900" class="sidebar__address-telephone">
-              8 800 890 8900
-            </a>
-          </address>
-
-          <div class="sidebar__language-box">
-            <label for="ru" class="sidebar__language-ru">
-              <input type="radio" name="language" id="ru" checked />
-              RU
-            </label>
-
-            <label for="en" class="sidebar__language-en">
-              <input type="radio" name="language" id="en" />
-              EN
-            </label>
-
-            <label for="ch" class="sidebar__language-ch">
-              <input type="radio" name="language" id="ch" />
-              CH
-            </label>
           </div>
         </div>
       </div>
@@ -197,9 +201,7 @@
           <h1 class="nav-menu__title"> Услуги и сервисы </h1>
           <div class="nav-menu__button">
             <button class="nav-menu__submit-request hide" type="button">
-              <span class="nav-menu__button-text">
-                Оставить заявку
-              </span>
+              <span class="nav-menu__button-text"> Оставить заявку </span>
               <img
                 src="./img/request.webp"
                 class="nav-menu__submit-request-icon"
@@ -207,9 +209,7 @@
               />
             </button>
             <button class="nav-menu__repair-status hide" type="button">
-              <span class="nav-menu__button-text">
-                Статус ремонта
-              </span>
+              <span class="nav-menu__button-text"> Статус ремонта </span>
               <img
                 src="./img/check.webp"
                 class="nav-menu__repair-status-icon"
@@ -257,7 +257,7 @@
             </div>
             <button class="content-box__toggle button" type="button">
               <img
-                src="./img/icon.webp"
+                src="./img/icon.svg"
                 class="content-box__toggle-icon arrow"
                 alt="раскрыть или скрыть текст"
               />
@@ -266,7 +266,7 @@
           </div>
 
           <img
-            src="./img/picture.webp"
+            src="./img/picture.jpg"
             class="content-box__picture"
             alt="картинка с cps"
           />
@@ -281,7 +281,10 @@
           <div class="swiper-wrapper">
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-lenovo" src="./img/lenovo.webp" />
+                <img
+                  class="swiper-slide__logo-lenovo"
+                  src="./img/lenovo.webp"
+                />
                 <a class="swiper-slide__link-lenovo" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -391,7 +394,10 @@
 
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-lenovo" src="./img/lenovo.webp" />
+                <img
+                  class="swiper-slide__logo-lenovo"
+                  src="./img/lenovo.webp"
+                />
                 <a class="swiper-slide__link-lenovo" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -435,7 +441,7 @@
         </div>
         <button class="brands__toggle button hide" type="button">
           <img
-            src="./img/icon.webp"
+            src="./img/icon.svg"
             alt="Стрелка"
             class="brands__toggle-icon arrow"
           />
@@ -502,7 +508,7 @@
         </div>
         <button class="repairs__toggle button hide" type="button">
           <img
-            src="./img/icon.webp"
+            src="./img/icon.svg"
             class="repairs__toggle-icon arrow"
             alt="Стрелка"
           />
@@ -666,20 +672,20 @@
           </a>
         </div>
       </section>
+
+      <footer class="cps-footer">
+        <p class="cps-footer__text">
+          @ 2019 CPS<br />
+          Разработано командой Apesong
+        </p>
+
+        <p class="cps-footer__text"> Политика конфиденциальности </p>
+
+        <p class="cps-footer__text">
+          Информация, размещенная на данной<br />
+          странице, не является публичной офертой
+        </p>
+      </footer>
     </main>
-    <footer class="cps-footer">
-      <p class="cps-footer__text">
-        @ 2019 CPS<br/>
-        Разработано командой Apesong
-      </p>
-
-      <p class="cps-footer__text">
-        Политика конфиденциальности
-      </p>
-
-      <p class="cps-footer__text">
-        Информация, размещенная на данной<br/> странице, не является публичной офертой
-      </p>
-    </footer>
   </body>
 </html>

@@ -12,6 +12,31 @@ body {
   background-color: #f8f8f8;
   letter-spacing: -0.2px;
   color: $primary-text;
+
+  @media (min-width: 1120px) {
+    display: flex;
+
+    main {
+      flex: 1;
+      min-width: 0;
+    }
+    .sidebar {
+      display: block;
+      position: static;
+      flex-shrink: 0;
+
+      &__button-close {
+        display: none;
+      }
+      &__modal-backdrop {
+        display: none;
+      }
+      &__content-block {
+        box-shadow: none;
+        background-color: $background;
+      }
+    }
+  }
 }
 .cps-footer {
   @include flex-between;
@@ -19,6 +44,7 @@ body {
   text-align: center;
   flex-direction: column;
   margin: 16px;
+  flex-basis: 100%;
 
   &__text {
     font-size: 14px;
