@@ -5,7 +5,6 @@
   background-color: #f8f8f8;
   padding-top: 24px;
   padding-bottom: 40px;
-  
 }
 
 .upper-menu {
@@ -37,6 +36,14 @@
 }
 
 .nav-menu {
+  &__button-text {
+    font-family: $primary-font;
+    color: $primary-text;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -0.2px;
+  }
+
   &__title {
     position: relative;
     display: flex;
@@ -59,7 +66,7 @@
     }
   }
   &__list {
-    display: flex;
+    @include flex-between;
     overflow-x: auto;
     overflow-y: hidden;
     list-style: none;
@@ -77,7 +84,8 @@
 
     &:hover,
     &:focus-within,
-    &:active {
+    &:active,
+    &--active {
       border: 2px solid #b8ffec;
       background-color: $background;
       border-radius: 6px;
@@ -94,14 +102,15 @@
 .content-box {
   display: flex;
   flex-wrap: wrap;
-  width: 100%;
-  max-width: 1120px;
 
-  &__picture {
-    max-width: 100%;
-    height: auto;
+  &__picture-block {
+    width: 100%;
+
+    &-icon {
+      max-width: 100%;
+    }
   }
-  &__block {
+  &__content-block {
     padding: 0 16px;
     padding-bottom: $padding;
   }
@@ -113,7 +122,7 @@
   }
 }
 
-@media (min-width: 767px) and (max-width: 1119px) {
+@media (min-width: 767px) and (max-width: 1439px) {
   .upper-menu {
     &__profile {
       display: flex;
@@ -156,11 +165,11 @@
     &__content {
       padding-right: 48px;
     }
-    &__block {
+    &__content-block {
       padding: 0;
       width: 50%;
     }
-    &__picture {
+    &__picture-block {
       width: 50%;
     }
   }
@@ -172,25 +181,29 @@
     overflow: hidden;
   }
 }
-@media (min-width: 1120px) {
+@media (min-width: 1440px) {
+  .main-block {
+    padding-top: 43px;
+  }
+
   .upper-menu {
     display: none;
   }
   .nav-menu {
-    max-width: 1120px;
-    
     &__heading {
       @include flex-between;
       margin-right: 30px;
     }
 
     &__list {
+      @include flex-start;
       overflow: auto;
       flex-wrap: wrap;
       margin: 8px 34px 24px 34px;
       white-space: nowrap;
     }
     &__item {
+      width: 234px;
       margin: 0;
       padding: 0 16px;
     }
@@ -202,10 +215,6 @@
     &__button {
       display: flex;
       gap: 32px;
-      
-      &-text {
-        font-family: $medium;
-      }
     }
   }
 
@@ -216,12 +225,19 @@
     &__content {
       padding-right: 48px;
     }
-    &__block {
+    &__content-block {
       padding: 0;
       width: 50%;
     }
-    &__picture {
+    &__picture-block {
       width: 50%;
     }
+  }
+
+  .content-box__paragraph-second.hide {
+    display: block;
+    line-height: 20px;
+    max-height: 100px;
+    overflow: hidden;
   }
 }

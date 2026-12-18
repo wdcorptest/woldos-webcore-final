@@ -1,10 +1,6 @@
 @use '../mixins' as *;
 @use '../variables' as *;
 
-.brands__toggle-icon {
-  
-}
-
 button {
   @include reset-spacing;
   background: transparent;
@@ -21,6 +17,15 @@ button {
   }
 }
 a {
+  transition:
+    transform 0.1s,
+    filter 0.1s ease-in;
+  &:hover {
+    transform: translateX(2px);
+    color: $secondary-text;
+  }
+}
+.swiper-slide__link-image {
   transition:
     transform 0.1s,
     filter 0.1s ease-in;

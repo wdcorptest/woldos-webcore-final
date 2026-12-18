@@ -198,7 +198,7 @@
     <main class="main">
       <section class="main-block">
         <div class="nav-menu__heading">
-          <h1 class="nav-menu__title"> Услуги и сервисы </h1>
+          <h2 class="nav-menu__title"> Услуги и сервисы </h2>
           <div class="nav-menu__button">
             <button class="nav-menu__submit-request hide" type="button">
               <span class="nav-menu__button-text"> Оставить заявку </span>
@@ -220,7 +220,7 @@
         </div>
         <nav class="nav-menu__nav">
           <ul class="nav-menu__list">
-            <li class="nav-menu__item">
+            <li class="nav-menu__item nav-menu__item--active">
               <a href="#" class="nav-menu__link">Ремонтируемые бренды</a>
             </li>
             <li class="nav-menu__item">
@@ -241,7 +241,7 @@
           </ul>
         </nav>
         <div class="content-box">
-          <div class="content-box__block">
+          <div class="content-box__content-block">
             <div class="content-box__content">
               <p class="content-box__paragraph">
                 Мы являемся авторизованным сервисным центром по ремонту техники
@@ -252,7 +252,13 @@
                 Мы успешно работаем с 1992 года и заслужили репутацию надежного
                 партнера, что подтверждает большое количество постоянных
                 клиентов. Мы гордимся тем, что к нам обращаются по рекомендациям
-                и, в свою очередь, советуют нас родным и близким.
+                и, в свою очередь, советуют нас родным и близким. Мы стремимся
+                обеспечить высокое качество обслуживания и индивидуальный подход
+                к каждому клиенту. Наши специалисты внимательно относятся к
+                каждой заявке, проводят диагностику оборудования и подбирают
+                оптимальное решение для устранения неисправностей. Для нас важно
+                не только восстановить работоспособность вашей техники, но и
+                сохранить ваше доверие на долгие годы.
               </p>
             </div>
             <button class="content-box__toggle button" type="button">
@@ -265,18 +271,20 @@
             </button>
           </div>
 
-          <img
-            src="./img/picture.jpg"
-            class="content-box__picture"
-            alt="картинка с cps"
-          />
+          <div class="content-box__picture-block">
+            <img
+              src="./img/picture.jpg"
+              class="content-box__picture-block-icon"
+              alt="картинка с cps"
+            />
+          </div>
         </div>
       </section>
 
       <section class="brands-block">
-        <h3 class="brands-block__header header">
+        <h2 class="brands-block__header header">
           РЕМОНТ ТЕХНИКИ РАЗЛИЧНЫХ БРЕНДОВ
-        </h3>
+        </h2>
         <div class="swiper brands-block__swiper">
           <div class="swiper-wrapper">
             <div class="swiper-slide">
@@ -284,6 +292,7 @@
                 <img
                   class="swiper-slide__logo-lenovo"
                   src="./img/lenovo.webp"
+                  alt="Логотип"
                 />
                 <a class="swiper-slide__link-lenovo" href="#">
                   <img
@@ -300,6 +309,7 @@
                 <img
                   class="swiper-slide__logo-samsung"
                   src="./img/samsung.webp"
+                  alt="Логотип"
                 />
                 <a class="swiper-slide__link-samsung" href="#">
                   <img
@@ -313,7 +323,11 @@
 
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-apple" src="./img/apple.webp" />
+                <img
+                  class="swiper-slide__logo-apple"
+                  src="./img/apple.webp"
+                  alt="Логотип"
+                />
                 <a class="swiper-slide__link-apple" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -329,6 +343,7 @@
                 <img
                   class="swiper-slide__logo-view-sonic"
                   src="./img/view-sonic.webp"
+                  alt="Логотип"
                 />
                 <a class="swiper-slide__link-view-sonic" href="#">
                   <img
@@ -342,7 +357,11 @@
 
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-bosch" src="./img/bosch.webp" />
+                <img
+                  class="swiper-slide__logo-bosch"
+                  src="./img/bosch.webp"
+                  alt="Логотип"
+                />
                 <a class="swiper-slide__link-bosch" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -355,7 +374,11 @@
 
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-hp" src="./img/hp.webp" />
+                <img
+                  class="swiper-slide__logo-hp"
+                  src="./img/hp.webp"
+                  alt="Логотип"
+                />
                 <a class="swiper-slide__link-hp" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -368,7 +391,11 @@
 
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-acer" src="./img/acer.webp" />
+                <img
+                  class="swiper-slide__logo-acer"
+                  src="./img/acer.webp"
+                  alt="Логотип"
+                />
                 <a class="swiper-slide__link-acer" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -381,7 +408,11 @@
 
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-sony" src="./img/sony.webp" />
+                <img
+                  class="swiper-slide__logo-sony"
+                  src="./img/sony.webp"
+                  alt="Логотип"
+                />
                 <a class="swiper-slide__link-sony" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -397,37 +428,9 @@
                 <img
                   class="swiper-slide__logo-lenovo"
                   src="./img/lenovo.webp"
+                  alt="Логотип"
                 />
                 <a class="swiper-slide__link-lenovo" href="#">
-                  <img
-                    class="swiper-slide__link-image"
-                    src="./img/go.webp"
-                    alt="Кнопка перейти по ссылке"
-                  />
-                </a>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="swiper-slide__item-block">
-                <img
-                  class="swiper-slide__logo-samsung"
-                  src="./img/samsung.webp"
-                />
-                <a class="swiper-slide__link-samsung" href="#">
-                  <img
-                    class="swiper-slide__link-image"
-                    src="./img/go.webp"
-                    alt="Кнопка перейти по ссылке"
-                  />
-                </a>
-              </div>
-            </div>
-
-            <div class="swiper-slide">
-              <div class="swiper-slide__item-block">
-                <img class="swiper-slide__logo-apple" src="./img/apple.webp" />
-                <a class="swiper-slide__link-apple" href="#">
                   <img
                     class="swiper-slide__link-image"
                     src="./img/go.webp"
@@ -450,14 +453,14 @@
       </section>
 
       <section class="repairs-block">
-        <h4 class="repairs-block__header header">
+        <h2 class="repairs-block__header header">
           РЕМОНТ РАЗЛИЧНЫХ ВИДОВ ТЕХНИКИ
-        </h4>
+        </h2>
         <div class="swiper repairs-block__swiper">
           <div class="swiper-wrapper">
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <span class="item-text">Ремнот ноутбуков</span>
+                <span class="item-text">Ремонт ноутбуков</span>
                 <a class="swiper-slide__repairs-notebook" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -469,7 +472,7 @@
             </div>
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <span class="item-text">Ремнот планшетов</span>
+                <span class="item-text">Ремонт планшетов</span>
                 <a class="swiper-slide__repairs-notepad" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -481,7 +484,7 @@
             </div>
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <span class="item-text">Ремнот ПК</span>
+                <span class="item-text">Ремонт ПК</span>
                 <a class="swiper-slide__repairs-pc" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -493,7 +496,68 @@
             </div>
             <div class="swiper-slide">
               <div class="swiper-slide__item-block">
-                <span class="item-text">Ремнот мониторов</span>
+                <span class="item-text">Ремонт мониторов</span>
+                <a class="swiper-slide__repairs-monitors" href="#">
+                  <img
+                    class="swiper-slide__link-image"
+                    src="./img/go.webp"
+                    alt="Кнопка перейти по ссылке"
+                  />
+                </a>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="swiper-slide__item-block">
+                <span class="item-text">Ремонт ноутбуков</span>
+                <a class="swiper-slide__repairs-notebook" href="#">
+                  <img
+                    class="swiper-slide__link-image"
+                    src="./img/go.webp"
+                    alt="Кнопка перейти по ссылке"
+                  />
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-slide__item-block">
+                <span class="item-text">Ремонт планшетов</span>
+                <a class="swiper-slide__repairs-notepad" href="#">
+                  <img
+                    class="swiper-slide__link-image"
+                    src="./img/go.webp"
+                    alt="Кнопка перейти по ссылке"
+                  />
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-slide__item-block">
+                <span class="item-text">Ремонт ПК</span>
+                <a class="swiper-slide__repairs-pc" href="#">
+                  <img
+                    class="swiper-slide__link-image"
+                    src="./img/go.webp"
+                    alt="Кнопка перейти по ссылке"
+                  />
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-slide__item-block">
+                <span class="item-text">Ремонт мониторов</span>
+                <a class="swiper-slide__repairs-monitors" href="#">
+                  <img
+                    class="swiper-slide__link-image"
+                    src="./img/go.webp"
+                    alt="Кнопка перейти по ссылке"
+                  />
+                </a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="swiper-slide__item-block">
+                <span class="item-text">Ремонт мониторов</span>
                 <a class="swiper-slide__repairs-monitors" href="#">
                   <img
                     class="swiper-slide__link-image"
@@ -516,7 +580,7 @@
         </button>
       </section>
       <section class="prices-block">
-        <h5 class="prices-block__header header"> ЦЕНЫ НА УСЛУГИ </h5>
+        <h2 class="prices-block__header header"> ЦЕНЫ НА УСЛУГИ </h2>
         <div class="prices-block__grid">
           <div class="prices-block__heading hide">
             <span class="prices-block__heading-text">Ремонтные услуги</span>
